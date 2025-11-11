@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Página personal - Rosero Marcos</title>
+  <meta name="description" content="Página personal sencilla con información, estudios y enlaces a redes sociales.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="avatar">
+          <img src="fotoo.png" alt=>
+        </div>
+        <div>
+          <h1>ROSERO MARCOS</h1>
+          <p>UNIVERSIDAD TECNICA DE MANABI</p>
+        </div>
+      </div>
+
+      <nav class="socials">
+        <a class="social-link whatsapp" href="https://wa.me/+593991991081" target="_blank">WhatsApp</a>
+        <a class="social-link instagram" href="https://www.instagram.com/marcoss_rose/" target="_blank">Instagram</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="card">
+        <h2>Sobre mí</h2>
+        <p>Soy estudiante de la carrera de Tecnología de Transformación. Me apasiona la tecnología y todo lo relacionado con la innovación. En mi tiempo libre disfruto salir, compartir con amigos y aprender cosas nuevas que me ayuden a crecer tanto personal como profesionalmente. Me considero una persona curiosa, abierta a nuevos retos y siempre dispuesta a seguir aprendiendo.</p>
+      </section>
+
+      <aside class="card">
+        <h3>Contacto</h3>
+        <p><strong>Email:</strong> marcosrosero28sep@gmail.com</p>
+        <p><strong>Teléfono:</strong> +593 991 991 081</p>
+        <p><strong>Ubicación:</strong> Portoviejo, Ecuador</p>
+      </aside>
+    </main>
+
+    <footer>
+      &copy; <span id="year"></span> — Página personal hecha con HTML y CSS básico.
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
